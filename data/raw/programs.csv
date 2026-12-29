@@ -1,0 +1,11 @@
+program_id,program_name,department,hours
+P01,SQL Fundamentals,Computer,40
+P02,Database Design,Computer,40
+P03,Python Basics,Computer,50
+P04,Power BI Reporting,Computer,30
+P05,Network Basics,Cybersecurity,40
+P06,Security Awareness,Cybersecurity,20
+P07,Cryptography Basics,Cybersecurity,35
+P08,Practical AI Skills,AI,24
+P09,Prompt Engineering,AI,16
+P10,Office Applications,General,30
